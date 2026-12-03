@@ -241,11 +241,10 @@ table{width:100%;border-collapse:collapse;margin:16px 0}th,td{text-align:left;pa
 .b{height:10px;background:#F3ECE0;border-radius:6px;overflow:hidden;margin-bottom:4px}.f{height:100%;background:#2A9D8F}.lv{font-weight:700;color:#6A0000;font-size:1.05rem;margin-top:14px}
 .reco{background:#F3ECE0;border-left:4px solid #2A9D8F;padding:14px 18px;border-radius:10px;margin-top:14px}.reco h3{color:#6A0000;margin:0 0 8px}.reco li{margin:5px 0;font-size:.92rem}
 .ft{margin-top:26px;padding-top:16px;border-top:1px solid #e3d8c8;font-size:.82rem;color:#8a7a72;text-align:center}.ft a{color:#b9863a;font-weight:700;text-decoration:none}</style></head><body>
-<div class="hd"><h1>${r.toolName}</h1><p>AN Psixoloji Dəstək və Reabilitasiya Mərkəzi · ${t('report')}</p></div>
+<div class="hd"><h1>${r.toolName}</h1><p>SECURITY GROUP · ${t('report')}</p></div>
 <div class="meta"><span><b>${t('pf_child')}:</b> ${p.name||'—'}</span><span><b>${t('pf_age')}:</b> ${p.age||'—'}</span><span><b>${t('pf_spec')}:</b> ${p.spec||'—'}</span><span><b>${t('date')}:</b> ${date}</span></div>
 ${body}<div class="reco"><h3>${t('recommend')}</h3><ul>${recos}</ul></div>${parentBlock}
-<div class="ft">AN Psixoloji Dəstək və Reabilitasiya Mərkəzi · Bakı, Nizami r., Rizvan Teymurov 59 · +994 55 415 72 15<br>
-<a href="https://aze-ai.az">securtiy_group</a> · ${t('disclaimer')}</div></body></html>`;
+<div class="ft"><a href="https://aze-ai.az">securtiy_group</a> · ${t('disclaimer')}</div></body></html>`;
   const blob=new Blob([html],{type:'text/html'}); const a=document.createElement('a');
   a.href=URL.createObjectURL(blob); a.download=`${r.toolName.replace(/[^a-zA-Z0-9]+/g,'_')}_${(p.name||'usaq').replace(/\s+/g,'_')}.html`; a.click(); URL.revokeObjectURL(a.href);
 }
@@ -369,7 +368,7 @@ function abaBuildModal(){
     <div id="verifyStep1">
       <p class="muted" style="margin:2px 0 10px">Qiymətləndirməni keçirmək üçün bir dəfə qeydiyyatdan keç.</p>
       <div id="fldName"><label>Ad Soyad</label><input id="vName" type="text" placeholder="Ad Soyad" autocomplete="name"></div>
-      <div id="fldWork"><label>İş yeri</label><input id="vWork" type="text" placeholder="Məs. AN Psixoloji Mərkəzi"></div>
+      <div id="fldWork"><label>İş yeri</label><input id="vWork" type="text" placeholder="Məs. Psixoloji mərkəz"></div>
       <label>Telefon nömrəsi</label><input id="vPhone" type="tel" placeholder="+994 XX XXX XX XX" autocomplete="tel">
       <label id="vPinLabel">PIN təyin et (min. 4 rəqəm)</label><input id="vPin" type="password" maxlength="8" placeholder="••••">
       <div class="verify-err" id="vErr1"></div>
